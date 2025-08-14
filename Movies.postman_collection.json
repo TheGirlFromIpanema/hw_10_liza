@@ -1,0 +1,126 @@
+{
+	"info": {
+		"_postman_id": "209043f4-4723-4b0e-827d-8e91820684c0",
+		"name": "Movies",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43779836",
+		"_collection_link": "https://liza-2684853.postman.co/workspace/Java27-30-Liza~c740e4a4-daf0-448a-a051-c5a121012f8d/collection/43779836-209043f4-4723-4b0e-827d-8e91820684c0?action=share&source=collection_link&creator=43779836"
+	},
+	"item": [
+		{
+			"name": "RusLang",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3800/movie/langRus",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3800",
+					"path": [
+						"movie",
+						"langRus"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Genres",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3800/movie/genres",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3800",
+					"path": [
+						"movie",
+						"genres"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "topAwards",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3800/movie/topAwards",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3800",
+					"path": [
+						"movie",
+						"topAwards"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Year2010",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3800/movie/movieByYear",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3800",
+					"path": [
+						"movie",
+						"movieByYear"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "tomatoesBetter",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3800/movie/tomatoesBetter",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3800",
+					"path": [
+						"movie",
+						"tomatoesBetter"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
